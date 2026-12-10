@@ -317,6 +317,15 @@ $link->tap('Create multiple pages');
 $link->reveal(false);
 $action_output .= $link->button_secondary('new');
 
+if (is_file('book.import-multi-image.php'))
+{
+	$link->url('book.import-multi-image.php');
+	$link->tap('Import multi-image page');
+	$link->reveal(false);
+	$action_output .= $link->button_secondary('new');
+}
+
+
 $view->action($action_output);
 
 $new_image = <<<EOL

@@ -1,4 +1,4 @@
-Grawlix is a content management system (CMS) for webcomics.
+Grawlix is a content management system (CMS) for webcomics. Originally created by Diverging Dreams, it is now being maintained as an open source project here.
 
 REQUIREMENTS
 ---
